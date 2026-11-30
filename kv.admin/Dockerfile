@@ -10,7 +10,7 @@ COPY . .
 RUN mvn clean package -DskipTests -pl kv.admin -am
 
 # Runtime stage. Temurin 21.0.12_8 JRE (pinned 2026-08-22).
-FROM eclipse-temurin:21.0.12.1_1-jre-resolute@sha256:e9a838377dc3719c0a0e7d1ac2e13d6f49c5cacd643f9a22024845736bb00ad9
+FROM eclipse-temurin:21.0.13.1_2-jre-resolute@sha256:4249bd74371ea0e4b7d40da7f1d4354a894be80812abf7e4ea5bdd421dc3f6c8
 
 WORKDIR /app
 

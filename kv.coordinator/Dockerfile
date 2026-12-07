@@ -1,5 +1,5 @@
 # Multi-stage build for Coordinator. Maven 3.9.16 / Temurin 21 (pinned 2026-08-22).
-FROM maven:3.9-eclipse-temurin-26-noble@sha256:b2c1ad85954592f9928e84327c65201f308ad9b5d8ed7d5b823717c97bf23fbb AS builder
+FROM maven:3.10.0-eclipse-temurin-26-noble@sha256:69a6c37f0a91fca2c9d0cdd684c9c0ea7b1bc00d4196749c24440b2e02ad163d AS builder
 
 WORKDIR /build
 
